@@ -1,0 +1,25 @@
+_BASE_: revis_online_ViTL_dinov2.yaml
+# PMT split decoder + suspicion evidence. Paper method is enabled by
+# revis_online_ViTL_dinov2_hierarchical.yaml (Risk-Constrained Expert Revision).
+MODEL:
+  QUERY_STRATEGY: revis
+  BACKBONE:
+    SUSPICION:
+      ENABLED: True
+      SPLIT_DECODER: True
+      TRACK_LAYERS: 3
+      WRITE_MEMORY: True
+      RESIDUAL_SCALE: 0.1
+      K_VALUE: 0.1
+      DECISION_SELECT:
+        ENABLED: False
+        MODE: "manual"
+      ADAPTIVE_PARETO:
+        CANDIDATES: [0.0, 0.25, 0.5, 1.0]
+        ENABLE_HIST: True
+        HIDDEN_DIM: 32
+        EXPLORE_EPS: 0.0
+        VALUE_LOSS_WEIGHT: 1.0
+        VALUE_TARGET: soft
+        SUSPECT_RHO: 0.5
+OUTPUT_DIR: outputs/vipseg_revis

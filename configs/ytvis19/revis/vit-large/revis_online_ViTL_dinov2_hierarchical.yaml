@@ -1,0 +1,30 @@
+_BASE_: revis_online_ViTL_dinov2_adaptive_pareto.yaml
+# REVIS (Risk-Constrained Expert Revision): Temporal / Visual experts,
+# Joint Correction gain, Risk Head, selection over {NONE, T, V, TV}.
+MODEL:
+  QUERY_STRATEGY: revis
+  BACKBONE:
+    SUSPICION:
+      HIERARCHICAL_REFLECTION:
+        ENABLED: True
+        VARIANT: full
+        HIDDEN_DIM: 128
+        CAUSE_DIM: 32
+        REPORT_DIM: 32
+        TEMPORAL_EXPERT: True
+        VISUAL_EXPERT: True
+        META_DECISION: True
+        RISK_THRESHOLD: 0.15
+        GAIN_LOSS_WEIGHT: 1.0
+        JOINT_GAIN_LOSS_WEIGHT: 1.0
+        ACTION_RISK_LOSS_WEIGHT: 1.0
+        DECISION_LOSS_WEIGHT: 1.0
+        STRENGTH_LOSS_WEIGHT: 0.5
+        ORACLE_EPSILON: 0.0001
+        CANDIDATE_EVAL_ENABLED: True
+        CANDIDATE_EVAL_PROB: 1.0
+        CANDIDATE_EVAL_MAX_EXPERTS: 3
+        APPLY_AT_TEST: True
+        ACTION_MIX_ENABLED: False
+        ACTION_MIX_PROBS: [0.25, 0.25, 0.25, 0.25]
+OUTPUT_DIR: outputs/yt19_revis

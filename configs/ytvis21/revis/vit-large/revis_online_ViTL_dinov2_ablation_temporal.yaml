@@ -1,0 +1,10 @@
+_BASE_: revis_online_ViTL_dinov2_hierarchical.yaml
+# Paper Table VI Temp-only.
+MODEL:
+  BACKBONE:
+    SUSPICION:
+      HIERARCHICAL_REFLECTION:
+        VARIANT: single_temporal
+        TEMPORAL_EXPERT: True
+        VISUAL_EXPERT: False
+OUTPUT_DIR: outputs/yt21_revis_ablation_temporal

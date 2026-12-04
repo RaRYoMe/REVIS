@@ -1,0 +1,2 @@
+_BASE_: ../VIPSeg/revis/vit-large/revis_online_ViTL_dinov2_hierarchical.yaml
+# Paper Table III: VIPSeg (VPS), Risk-Constrained Expert Revision.

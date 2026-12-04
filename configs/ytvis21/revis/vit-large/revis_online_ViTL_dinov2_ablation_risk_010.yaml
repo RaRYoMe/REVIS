@@ -1,0 +1,8 @@
+_BASE_: revis_online_ViTL_dinov2_hierarchical.yaml
+# Paper Table VIII Risk τ = 0.10.
+MODEL:
+  BACKBONE:
+    SUSPICION:
+      HIERARCHICAL_REFLECTION:
+        RISK_THRESHOLD: 0.10
+OUTPUT_DIR: outputs/yt21_revis_ablation_risk_010

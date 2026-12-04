@@ -1,0 +1,2 @@
+_BASE_: ../ytvis21/revis/vit-large/revis_online_ViTL_dinov2_ablation_risk_010.yaml
+# Paper Table VIII: τ_risk = 0.10.

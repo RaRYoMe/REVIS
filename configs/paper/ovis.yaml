@@ -1,0 +1,2 @@
+_BASE_: ../ovis/revis/vit-large/revis_online_ViTL_dinov2_hierarchical.yaml
+# Paper Table II: OVIS, Risk-Constrained Expert Revision.

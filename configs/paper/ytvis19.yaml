@@ -1,0 +1,2 @@
+_BASE_: ../ytvis19/revis/vit-large/revis_online_ViTL_dinov2_hierarchical.yaml
+# Paper Table II: YouTube-VIS 2019, Risk-Constrained Expert Revision.
