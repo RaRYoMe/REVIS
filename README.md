@@ -1,7 +1,5 @@
 # REVIS: Risk-Constrained Expert Revision for Online Video Instance Segmentation
 
-**IEEE Transactions on Multimedia**
-
 ## Overview
 
 Query-based online video instance segmentation carries object queries across frames. After occlusion, fast motion, or appearance change, those queries can drift from the current object. Applying a correction to every query can raise average accuracy, but it can also overwrite well-aligned queries and introduce new errors.
