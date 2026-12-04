@@ -1,6 +1,6 @@
 # REVIS: Risk-Constrained Expert Revision for Online Video Instance Segmentation
 
-![REVIS_main](E:\uni\code\REVIS\REVIS\assessts\REVIS_main.png)
+![REVIS_main](assets/REVIS_main.png)
 
 ## Overview
 
