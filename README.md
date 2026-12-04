@@ -30,12 +30,6 @@ pip install git+https://github.com/cocodataset/panopticapi.git
 python3 -m pip install -r requirements.txt
 ```
 
-[Weights & Biases](https://wandb.ai/) (wandb) is used for experiment logging. To enable wandb, log in to your account:
-
-```bash
-wandb login
-```
-
 ## Data preparation
 
 [Download and prepare the datasets.](datasets/README.md)
@@ -100,18 +94,6 @@ python3 train_net_video.py \
 
 Replace `/path/to/init.pth` with the initialization checkpoint. Replace `/path/to/output` with the directory where training logs and checkpoints should be written.
 
-Paper configs:
-
-| Task | Dataset | Config |
-| ---- | ------- | ------ |
-| VIS | YouTube-VIS 2019 | `configs/paper/ytvis19.yaml` |
-| VIS | YouTube-VIS 2021 | `configs/paper/ytvis21.yaml` |
-| VIS | OVIS | `configs/paper/ovis.yaml` |
-| VPS | VIPSeg | `configs/paper/vipseg.yaml` |
-| VSS | VSPW | `configs/paper/vspw.yaml` |
-
-Ablations on YouTube-VIS 2021: `configs/ablation/ytvis21_temporal.yaml`, `ytvis21_visual.yaml`, `ytvis21_risk_010.yaml`, `ytvis21_risk_020.yaml`.
-
 ## Demo
 
 ```bash
@@ -120,15 +102,6 @@ python tools/demo/video_demo.py \
   --input /path/to/images_folder \
   --output /path/to/output \
   --opts MODEL.WEIGHTS /path/to/weight.pth
-```
-
-## Upcoming Features
-
-```
-- [x] Inference code
-- [x] Training code
-- [x] Evaluation code
-- [x] Visualization code
 ```
 
 ## Citation
@@ -149,8 +122,5 @@ This project builds upon code from the following libraries and repositories:
 - [EoMT](https://github.com/tue-mps/eomt) (MIT License)
 - [Detectron2](https://github.com/facebookresearch/detectron2) (Apache-2.0 License)
 - [Mask2Former](https://github.com/facebookresearch/Mask2Former) (Apache-2.0 License)
-- [MinVIS](https://github.com/NVlabs/MinVIS) (Nvidia Source Code License-NC)
-- [CAVIS](https://github.com/Seung-Hun-Lee/CAVIS) (MIT License)
-- [DVIS++](https://github.com/zhang-tao-whu/DVIS_Plus) (MIT License)
 - [Hugging Face Transformers](https://github.com/huggingface/transformers) (Apache-2.0 License)
 - [PyTorch Image Models (timm)](https://github.com/huggingface/pytorch-image-models) (Apache-2.0 License)
